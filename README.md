@@ -57,6 +57,13 @@
 - 空间地图中香港、澳门、台湾暂无对应普查数据。
 - 如需检验成因（如迁移、生育偏好对性别比的影响），需要引入人口迁移、出生人口性别比等更多维度的数据，并使用适当的因果推断方法。
 
+## 七、AI 使用说明
+
+| 项目 | 内容 |
+| --- | --- |
+| 使用的AI工具 | DeepSeek |
+| 主要用途 | 代码生成、调试辅助、文档撰写、思路整理 |
+
 ---
 
 # English Version
@@ -113,3 +120,12 @@ Run order: first run `00_data_cleaning.py` to generate the CSV, then run the oth
 - The correlation coefficient is affected by sample size and outliers and does not imply causation.
 - No census data is available for Hong Kong, Macao and Taiwan in the map.
 - To test causes (e.g. the effects of migration or fertility preferences on the sex ratio), additional dimensions of data such as migration and sex ratio at birth are needed, together with appropriate causal inference methods.
+
+## 7. AI Tools Declaration
+
+| Item | Content |
+| --- | --- |
+| AI Tool Used | DeepSeek |
+| Main Purpose | Code generation, debugging assistance, documentation writing, and idea organization |
+
+
